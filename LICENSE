@@ -1,3 +1,58 @@
+========================================================================
+LICENSE SUMMARY
+========================================================================
+
+I2C-HEADUNIT — Qwiic-Compatible I2C 4x20 LCD Head Unit
+Copyright (C) 2025-2026 Iowa Scaled Engineering (Michael Petersen & Nathan Holmes)
+
+This project is dual-licensed as open-source hardware and open-source
+software:
+
+1. HARDWARE — Creative Commons Attribution-ShareAlike 3.0 Unported
+   (CC BY-SA 3.0)
+
+   Applies to all hardware design files, schematics, PCB layouts,
+   fabrication/Gerber outputs, mechanical files, and documentation
+   (including files in kicad/ and pg/).
+
+   You are free to:
+   - Share — copy and redistribute the material in any medium or format
+   - Adapt — remix, transform, and build upon the material for any
+     purpose, even commercially
+
+   Under the following terms:
+   - Attribution — You must give appropriate credit, provide a link to
+     the license, and indicate if changes were made.
+   - ShareAlike — If you remix, transform, or build upon the material,
+     you must distribute your contributions under the same license as
+     the original.
+
+   License summary: https://creativecommons.org/licenses/by-sa/3.0/
+   Full legal code: https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+2. SOFTWARE — GNU General Public License v3.0 (GPL-3.0)
+
+   Applies to all software, firmware, source code, and build scripts
+   (including files in src/).
+
+   This program is free software: you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation, either version 3 of the License, or
+   any later version.
+
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   The full text of the GNU General Public License v3.0 is included
+   below, and is also available at:
+   https://www.gnu.org/licenses/gpl-3.0.html
+
+========================================================================
+GNU GENERAL PUBLIC LICENSE (Version 3, 29 June 2007)
+========================================================================
+
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 

@@ -1,6 +1,6 @@
-# i2c-headunit
+# I2C-HEADUNIT
 
-Qwiic-compatible I2C head unit from Iowa Scaled Engineering, providing a 4x20 HD44780 character LCD controller with pushbutton and GPIO input reporting over I2C.
+Qwiic-compatible I2C head unit from [Iowa Scaled Engineering](https://www.iascaled.com/), providing a 4x20 HD44780 character LCD controller with pushbutton and GPIO input reporting over I2C (designed for use with projects such as [`ckt-defect`](https://github.com/IowaScaledEngineering/ckt-defect)).
 
 ## Overview
 
@@ -11,11 +11,20 @@ Qwiic-compatible I2C head unit from Iowa Scaled Engineering, providing a 4x20 HD
 
 ## Repository Structure
 
-- `src/` — AVR firmware source code and `Makefile`
-- `kicad/` — KiCad schematic and PCB layout files
-- `pg/` — Production Gerber and schematic PDF releases
+```text
+.
+├── kicad/      # KiCad schematic and PCB layout files
+├── pg/         # Production Gerber releases, drill files, and schematic PDFs
+└── src/        # AVR firmware source code and Makefile
+```
 
-## Building the Firmware
+## Hardware (`kicad/` & `pg/`)
+
+All hardware designs are created in KiCad, with released fabrication packages (Gerbers, drill files, and schematic PDFs) stored in `pg/` (`v1.0`, `v1.1`).
+
+## Software (`src/`)
+
+### Building and Uploading
 
 Requires `avr-gcc`, `avr-libc`, and `avrdude`.
 
@@ -39,4 +48,9 @@ Also includes Peter Fleury's HD44780U LCD library (`src/lcd.c`, `src/lcd.h`) and
 
 ## License
 
-The firmware source code in this repository is licensed under the GNU General Public License v3.0 (or any later version). See [LICENSE](LICENSE) for the full text.
+Like all public Iowa Scaled Engineering designs, this project is both open-source hardware and open-source software:
+
+- **Hardware** (`kicad/`, `pg/`): Licensed under the [Creative Commons Attribution-ShareAlike 3.0 Unported License (CC BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Software** (`src/`): Licensed under the [GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.html).
+
+See [LICENSE](LICENSE) for full license details.
